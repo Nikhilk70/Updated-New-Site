@@ -199,9 +199,10 @@ img {
   vertical-align: middle;
   border-style: none;
   transition: 0.3s;
+  width: 15dvw;
 }
 .product_section .row .detail-box h5 {
-  margin-left: 15px;
+  margin-left: -13px;
 }
 .product_section .row img {
   vertical-align: middle;
